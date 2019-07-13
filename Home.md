@@ -218,3 +218,4 @@ php Client.ph
 参考网站：
 
 *   [PHP RPC 开发之 Thrift](https://link.jianshu.com?t=http://courages.us/archives/621)
+*   [sonnguyen]https://sonnguyen.ws/apache-thrift-hello-world-php-python-part-1/
