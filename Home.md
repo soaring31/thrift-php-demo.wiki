@@ -219,3 +219,4 @@ php Client.ph
 
 *   [PHP RPC 开发之 Thrift](https://link.jianshu.com?t=http://courages.us/archives/621)
 *   [apache-thrift-hello-world-php-python-part-1/](https://sonnguyen.ws/apache-thrift-hello-world-php-python-part-1/)
+*   [apache_thrift](https://www.ibm.com/developerworks/cn/java/j-lo-apachethrift/index.html)
